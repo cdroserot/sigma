@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/davidrosero/Documents/sigma/src/math_engine /Users/davidrosero/Documents/sigma/src/modules)",
+      "Bash(pip install *)",
+      "Bash(python -c ' *)"
+    ],
+    "additionalDirectories": [
+      "/Users/davidrosero/Documents/sigma/src"
+    ]
+  }
+}
